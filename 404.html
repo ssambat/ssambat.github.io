@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Edition Route Not Found — Smaran Sambat</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+  <script>
+    (function(){
+      var p = window.location.pathname || "/";
+      if (p.indexOf("/list/") === 0 || p.indexOf("/profile/") === 0) {
+        window.location.replace("/#" + p.replace(/^\/+/, ""));
+      }
+    })();
+  </script>
+  <style>
+    body{margin:0;background:#fcfbf8;color:#121212;font-family:Georgia,"Times New Roman",serif;display:flex;min-height:100vh;align-items:center;justify-content:center;padding:24px;}
+    .box{max-width:560px;border-top:3px solid #121212;border-bottom:1px solid #121212;padding:34px 8px;text-align:center;}
+    .kicker{font-family:system-ui,-apple-system,sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#a4181e;margin-bottom:10px;}
+    h1{margin:0 0 12px;font-size:32px;line-height:1.15;}
+    p{margin:0 0 22px;font-size:17px;line-height:1.55;color:#4a4844;}
+    .links{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;font-family:system-ui,-apple-system,sans-serif;font-size:13px;}
+    a{color:#121212;text-decoration:none;border:1px solid #121212;padding:8px 14px;border-radius:3px;font-weight:600;}
+    a.primary{background:#121212;color:#fcfbf8;}
+    a:hover{opacity:.82;}
+  </style>
+</head>
+<body>
+  <main class="box">
+    <div class="kicker">Smaran Sambat • Archival Edition</div>
+    <h1>Page Not Found in Print Archive</h1>
+    <p>The requested address is not on file. Return to the main newsstand or open one of our active indexed editions directly.</p>
+    <div class="links">
+      <a class="primary" href="/">Return to Front Page</a>
+      <a href="/#list/living-crowns-29/front">The Living Crowns</a>
+      <a href="/#list/the-gatherings/front">The Gatherings</a>
+      <a href="/#list/the-culture/front">The Culture</a>
+    </div>
+  </main>
+</body>
+</html>

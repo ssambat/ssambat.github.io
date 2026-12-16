@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ssambat.github.io/sitemap.xml
